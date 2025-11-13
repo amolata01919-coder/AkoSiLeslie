@@ -1,0 +1,146 @@
+/* Container */
+.tenant-container {
+  padding: 20px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  width:60pc;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Buttons */
+.add-btn {
+  background-color: #1d4ed8;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+.add-btn:hover { background-color: #228b22; }
+
+.edit-btn {
+  background-color: #facc15;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.edit-btn:hover { background-color: #fbbf24; }
+
+.delete-btn {
+  background-color: #ef4444;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+}
+.delete-btn:hover { background-color: #dc2626; }
+
+/* Table */
+.tenant-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tenant-table th, .tenant-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.tenant-table th {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.tenant-table tr:hover {
+  background-color: #f3f4f6;
+}
+
+/* Paid/Unpaid badges */
+.paid {
+  color: #228b22;
+}
+.unpaid{
+    color: rgb(225, 13, 13);
+}
+/* Notification Modal Style */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Center the modal */
+  background-color: #fefefe;
+  padding: 20px;
+  border-radius: 8px;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  animation: popIn 0.3s ease-out;
+}
+
+
+/* Animation for pop-in effect */
+@keyframes popIn {
+  from {
+    transform: translate(-50%, -40%);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%,-50%);
+    opacity: 1;
+  }
+}
+
+/* Modal Content */
+.modal-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input Fields */
+.form-input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.submit-btn {
+  background-color: #1d4ed8;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.cancel-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}

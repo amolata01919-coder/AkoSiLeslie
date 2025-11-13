@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.bg-primary {
+  background: linear-gradient(#228b22, #940771, #eef2f7);
+}
+
+h1, p {
+  color: white;
+}
+.container{
+  width: 100%;
+  
+}

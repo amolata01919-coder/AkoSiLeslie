@@ -1,0 +1,79 @@
+.room-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 12px;
+}
+.modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Modal form buttons */
+.modal-content button {
+  margin-right: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.modal-content button[type="submit"] {
+  background-color: #000;
+  color: #fff;
+}
+
+.modal-content button[type="button"] {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.modal {
+  
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;               /* center content */
+  justify-content: center;
+  align-items: center;
+}
+.room-table th,
+.room-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.room-table th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+
+.room-table tr:hover {
+  background-color: #f9fafb;
+}
+
+.room-table button {
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.room-table button:first-of-type {
+  background-color: #000;
+  color: #fff;
+}
+
+.room-table button:last-of-type {
+  background-color: #ef4444;
+  color: #fff;
+}

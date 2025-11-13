@@ -1,0 +1,48 @@
+/* Main container: sidebar + main content side by side */
+.app-layout {
+  display: flex;          /* horizontal layout */
+  min-height: 100vh;      /* full viewport height */
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar styling */
+.sidebar {
+  width: 250px;           /* fixed width */
+  background-color: #1f2937; /* dark gray */
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+
+}
+div{
+margin-left: 0px;
+
+}
+/* Sidebar links */
+.sidebar .logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.sidebar .nav-link {
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background-color: #374151;
+}
+
+/* Main content takes remaining space */
+.main-content {
+  flex: 1;
+  background-color: #f3f4f6;
+  padding: 20px;
+}

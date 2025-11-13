@@ -1,0 +1,75 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body background */
+body {
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:#228b22;
+}
+
+/* Login form container */
+.Form {
+  background-color: #91cc91;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 360px;
+}
+
+/* Login header */
+.Form h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Input fields */
+.Form input[type="email"],
+.Form input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.Form input:focus {
+  outline: none;
+}
+
+/* Error message */
+.Form .error {
+  color: #dc2626; /* red */
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Submit button */
+.Form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #228b22;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.Form button:hover {
+  background-color: #161716;
+}
+
